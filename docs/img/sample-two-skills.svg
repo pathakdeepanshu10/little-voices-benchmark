@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300" role="img" aria-labelledby="title desc">
+  <title id="title">Synthetic sample: understanding a child and noticing errors are different skills</title>
+  <desc id="desc">Synthetic data, not real models. model-a: 83% recognised, 16% of errors caught; model-b: 54% recognised, 75% of errors caught; model-c: 52% recognised, 60% of errors caught. Lines show 95% intervals.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; fill: #1f2328; }
+    .muted { fill: #59636e; }
+    .small { font-size: 12px; }
+  </style>
+  <rect x="0.5" y="0.5" width="879" height="299" rx="12" fill="#ffffff" stroke="#d1d9e0"/>
+  <text x="28" y="40" font-size="15" font-weight="600">Two different skills</text>
+  <text x="28" y="60" class="small muted">For a model that writes words, writing the word the child meant hides how they said it. Lines show 95% intervals.</text>
+  <rect x="684" y="24" width="168" height="26" rx="13" fill="#fff8c5" stroke="#d4a72c"/>
+  <text x="768" y="41" text-anchor="middle" font-size="11" font-weight="600" letter-spacing="0.04em">SYNTHETIC DATA</text>
+  <circle cx="34" cy="88" r="6" fill="#257de0"/>
+  <text x="46" y="92" class="small">Track 1: understood the word the child meant</text>
+  <circle cx="370.4" cy="88" r="6" fill="#f47230"/>
+  <text x="382.4" y="92" class="small">Track 2: caught the child's errors</text>
+  <line x1="260.0" y1="108" x2="260.0" y2="256" stroke="#e7e7e7"/>
+  <text x="260.0" y="276" text-anchor="middle" class="small muted">0%</text>
+  <line x1="405.0" y1="108" x2="405.0" y2="256" stroke="#e7e7e7"/>
+  <text x="405.0" y="276" text-anchor="middle" class="small muted">25%</text>
+  <line x1="550.0" y1="108" x2="550.0" y2="256" stroke="#e7e7e7"/>
+  <text x="550.0" y="276" text-anchor="middle" class="small muted">50%</text>
+  <line x1="695.0" y1="108" x2="695.0" y2="256" stroke="#e7e7e7"/>
+  <text x="695.0" y="276" text-anchor="middle" class="small muted">75%</text>
+  <line x1="840.0" y1="108" x2="840.0" y2="256" stroke="#e7e7e7"/>
+  <text x="840.0" y="276" text-anchor="middle" class="small muted">100%</text>
+  <text x="28" y="127" font-size="14" font-weight="600">model-a</text>
+  <text x="28" y="144" class="small muted">auto-corrects the child</text>
+  <line x1="662.5" y1="122" x2="791.7" y2="122" stroke="#257de0" stroke-width="2" stroke-linecap="round" stroke-opacity="0.45"/>
+  <circle cx="743.3" cy="122" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+  <text x="799.7" y="126" text-anchor="start" font-size="12" font-weight="600">83%</text>
+  <line x1="297.1" y1="138" x2="461.0" y2="138" stroke="#f47230" stroke-width="2" stroke-linecap="round" stroke-opacity="0.45"/>
+  <circle cx="352.8" cy="138" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+  <text x="289.1" y="142" text-anchor="end" font-size="12" font-weight="600">16%</text>
+  <text x="28" y="179" font-size="14" font-weight="600">model-b</text>
+  <text x="28" y="196" class="small muted">writes what it hears</text>
+  <line x1="467.7" y1="174" x2="668.7" y2="174" stroke="#257de0" stroke-width="2" stroke-linecap="round" stroke-opacity="0.45"/>
+  <circle cx="570.7" cy="174" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+  <line x1="552.9" y1="190" x2="781.0" y2="190" stroke="#f47230" stroke-width="2" stroke-linecap="round" stroke-opacity="0.45"/>
+  <circle cx="695.0" cy="190" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+  <text x="28" y="231" font-size="14" font-weight="600">model-c</text>
+  <text x="28" y="248" class="small muted">somewhere in between</text>
+  <line x1="478.8" y1="226" x2="646.5" y2="226" stroke="#257de0" stroke-width="2" stroke-linecap="round" stroke-opacity="0.45"/>
+  <circle cx="563.8" cy="226" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+  <line x1="496.3" y1="242" x2="704.3" y2="242" stroke="#f47230" stroke-width="2" stroke-linecap="round" stroke-opacity="0.45"/>
+  <circle cx="608.0" cy="242" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+</svg>

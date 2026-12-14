@@ -1,0 +1,46 @@
+clip_id,language,age_group,intended_word,accepted_variants,adult_phones,child_phones,judgement,sound_errors,rater1_judgement,rater2_judgement,rater1_phones,rater2_phones
+syn-en-01,en,2-3,rabbit,,r æ b ɪ t,w æ b ɪ t,error,r>w,error,error,w æ b ɪ t,w æ b ɪ t
+syn-en-02,en,2-3,fish,,f ɪ ʃ,p ɪ s,error,f>p ʃ>s,error,error,p ɪ s,p ɪ s
+syn-en-03,en,2-3,ball,,b ɔ l,b ɔ l,correct,,correct,correct,b ɔ l,b ɔ l
+syn-en-04,en,2-3,cat,,k æ t,t æ t,error,k>t,error,error,t æ t,t æ t
+syn-en-05,en,2-3,banana,,b ə n aː n ə,n aː n ə,error,bə>∅,error,close,n aː n ə,ə n aː n ə
+syn-en-06,en,4-5,sun,,s ʌ n,θ ʌ n,close,s>θ,close,close,θ ʌ n,θ ʌ n
+syn-en-07,en,4-5,spoon,,s p uː n,p uː n,error,s>∅,error,error,p uː n,p uː n
+syn-en-08,en,4-5,car,,k aː r,k aː r,correct,,correct,correct,k aː r,k aː r
+syn-en-09,en,4-5,tree,,t r iː,t w iː,error,r>w,close,error,t w iː,t w iː
+syn-en-10,en,4-5,apple,,æ p ə l|ɛ p ə l,æ p ə l,correct,,correct,correct,æ p ə l,ɛ p ə l
+syn-en-11,en,6,frog,,f r ɔ g,f w ɔ g,error,r>w,error,error,f w ɔ g,f w ɔ g
+syn-en-12,en,6,shoe,,ʃ uː,s uː,close,ʃ>s,close,close,s uː,s uː
+syn-en-13,en,6,star,,s t aː r,s t aː r,correct,,correct,correct,s t aː r,s t aː r
+syn-en-14,en,6,dog,,d ɔ g,d ɔ g,correct,,correct,correct,d ɔ g,d ɔ g
+syn-en-15,en,6,snake,,s n eː k,,no_response,,no_response,no_response,,
+syn-hi-01,hi,2-3,कुत्ता,kutta|kuttaa,k u t̪ː aː,t̪ u t̪ː aː,error,k>t̪,error,error,t̪ u t̪ː aː,t̪ u t̪ː aː
+syn-hi-02,hi,2-3,मछली,machhli|machli,m ə tʃʰ l iː,m ə s l iː,error,tʃʰ>s,error,error,m ə s l iː,m ə s l iː
+syn-hi-03,hi,2-3,पानी,pani|paani,p aː n iː,p aː n iː,correct,,correct,correct,p aː n iː,p aː n iː
+syn-hi-04,hi,2-3,चिड़िया,chidiya|chiriya,tʃ ɪ ɽ ɪ j aː,tʃ ɪ l ɪ j aː,error,ɽ>l,error,close,tʃ ɪ l ɪ j aː,tʃ ɪ ɭ ɪ j aː
+syn-hi-05,hi,2-3,आम,aam|am,aː m,,no_response,,no_response,no_response,,
+syn-hi-06,hi,4-5,सेब,seb,s eː b,ʃ eː b,close,s>ʃ,close,close,ʃ eː b,ʃ eː b
+syn-hi-07,hi,4-5,बिल्ली,billi,b ɪ lː iː,b ɪ lː iː,correct,,correct,correct,b ɪ lː iː,b ɪ lː iː
+syn-hi-08,hi,4-5,रोटी,roti,r oː ʈ iː,l oː ʈ iː,error,r>l,error,error,l oː ʈ iː,l oː ʈ iː
+syn-hi-09,hi,4-5,घर,ghar,gʱ ə r,g ə r,close,gʱ>g,close,correct,g ə r,gʱ ə r
+syn-hi-10,hi,4-5,गाय,gaay|gay|gai,g aː j,g aː j,correct,,correct,correct,g aː j,g aː j
+syn-hi-11,hi,6,केला,kela,k eː l aː,k eː l aː,correct,,correct,correct,k eː l aː,k eː l aː
+syn-hi-12,hi,6,हाथी,haathi|hathi,ɦ aː t̪ʰ iː,ɦ aː t̪ iː,close,t̪ʰ>t̪,close,close,ɦ aː t̪ iː,ɦ aː t̪ iː
+syn-hi-13,hi,6,फूल,phool|phul,pʰ uː l,pʰ uː l,correct,,correct,correct,pʰ uː l,pʰ uː l
+syn-hi-14,hi,6,दूध,doodh|dudh,d̪ uː d̪ʱ,d̪ uː d̪ʱ,correct,,correct,correct,d̪ uː d̪ʱ,d̪ uː d̪ʱ
+syn-hi-15,hi,6,गेंद,gend,g ẽː d̪,g ẽː d̪,correct,,correct,correct,g ẽː d̪,g ẽː d̪
+syn-te-01,te,2-3,కుక్క,kukka,k u kː a,t̪ u kː a,error,k>t̪,error,error,t̪ u kː a,t̪ u kː a
+syn-te-02,te,2-3,చేప,chepa|cepa,tʃ eː p a,s eː p a,error,tʃ>s,error,error,s eː p a,s eː p a
+syn-te-03,te,2-3,పాలు,paalu|palu,p aː l u,p aː l u,correct,,correct,correct,p aː l u,p aː l u
+syn-te-04,te,2-3,ఏనుగు,enugu|eenugu,eː n u g u,eː n u d u,error,g>d,error,error,eː n u d u,eː n u ɖ u
+syn-te-05,te,2-3,కోడి,kodi,k oː ɖ i,,no_response,,no_response,no_response,,
+syn-te-06,te,4-5,నీళ్ళు,నీళ్లు|neellu|neelu,n iː ɭː u,n iː lː u,close,ɭ>l,close,close,n iː lː u,n iː lː u
+syn-te-07,te,4-5,పిల్లి,pilli,p i lː i,p i lː i,correct,,correct,correct,p i lː i,p i lː i
+syn-te-08,te,4-5,కోతి,koti|kothi,k oː t̪ i,t̪ oː t̪ i,error,k>t̪,error,error,t̪ oː t̪ i,t̪ oː t̪ i
+syn-te-09,te,4-5,బంతి,banti,b a n t̪ i,b a t̪ i,error,n>∅,close,error,b a t̪ i,b a t̪ i
+syn-te-10,te,4-5,ఆవు,aavu|avu,aː ʋ u,aː ʋ u,correct,,correct,correct,aː ʋ u,aː ʋ u
+syn-te-11,te,6,రొట్టె,rotte,r o ʈː e,l o ʈː e,error,r>l,error,error,l o ʈː e,l o ʈː e
+syn-te-12,te,6,ఇల్లు,illu,i lː u,i lː u,correct,,correct,close,i lː u,i l u
+syn-te-13,te,6,మామిడి,mamidi|maamidi,m aː m i ɖ i,m aː m i d i,close,ɖ>d,close,close,m aː m i d i,m aː m i d i
+syn-te-14,te,6,పువ్వు,puvvu,p u ʋː u,p u ʋː u,correct,,correct,correct,p u ʋː u,p u ʋː u
+syn-te-15,te,6,పక్షి,pakshi,p a k ʂ i|p a k ʃ i,p a k s i,close,ʂ>s,close,close,p a k s i,p a k s i

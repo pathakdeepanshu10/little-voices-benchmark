@@ -1,0 +1,3 @@
+# Keep line endings identical on every OS (the CI checks the sample report byte for byte).
+* text=auto eol=lf
+*.svg text eol=lf

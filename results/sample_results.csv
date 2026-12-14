@@ -1,0 +1,138 @@
+model,slice,slice_value,metric,value,ci_low,ci_high,n,note
+therapists,overall,All,raw_agreement,0.8667,0.7382,0.9374,45,synthetic sample data (not a real result)
+therapists,overall,All,kappa_judgement,0.8074,0.6471,0.9347,45,synthetic sample data (not a real result)
+therapists,overall,All,kappa_error,0.9012,0.7270,1.0000,42,synthetic sample data (not a real result)
+therapists,overall,All,sound_error_rate,0.0379,0.0126,0.0675,42,synthetic sample data (not a real result)
+model-a-autocorrects,overall,All,t1_recognised,0.8333,0.6940,0.9168,42,synthetic sample data (not a real result)
+model-a-autocorrects,overall,All,t2_errors_caught,0.1600,0.0640,0.3465,25,synthetic sample data (not a real result); calls derived from words
+model-a-autocorrects,overall,All,t2_false_alarms,0.1765,0.0619,0.4103,17,synthetic sample data (not a real result); calls derived from words
+model-a-autocorrects,overall,All,t2_kappa,-0.0141,-0.2354,0.1700,42,synthetic sample data (not a real result); calls derived from words
+model-a-autocorrects,language,te,t1_recognised,0.7857,0.5241,0.9243,14,synthetic sample data (not a real result)
+model-a-autocorrects,language,te,t2_errors_caught,0.2222,0.0632,0.5474,9,synthetic sample data (not a real result); calls derived from words
+model-a-autocorrects,language,te,t2_false_alarms,0.2000,0.0362,0.6245,5,synthetic sample data (not a real result); calls derived from words
+model-a-autocorrects,language,te,t2_kappa,0.0175,-0.4000,0.4286,14,synthetic sample data (not a real result); calls derived from words
+model-a-autocorrects,language,hi,t1_recognised,0.9286,0.6853,0.9873,14,synthetic sample data (not a real result)
+model-a-autocorrects,language,hi,t2_errors_caught,0.0000,0.0000,0.3543,7,synthetic sample data (not a real result); calls derived from words
+model-a-autocorrects,language,hi,t2_false_alarms,0.1429,0.0257,0.5131,7,synthetic sample data (not a real result); calls derived from words
+model-a-autocorrects,language,hi,t2_kappa,-0.1429,-0.4286,0.0000,14,synthetic sample data (not a real result); calls derived from words
+model-a-autocorrects,language,en,t1_recognised,0.7857,0.5241,0.9243,14,synthetic sample data (not a real result)
+model-a-autocorrects,language,en,t2_errors_caught,0.2222,0.0632,0.5474,9,synthetic sample data (not a real result); calls derived from words
+model-a-autocorrects,language,en,t2_false_alarms,0.2000,0.0362,0.6245,5,synthetic sample data (not a real result); calls derived from words
+model-a-autocorrects,language,en,t2_kappa,0.0175,-0.3462,0.3636,14,synthetic sample data (not a real result); calls derived from words
+model-a-autocorrects,age_group,2-3,t1_recognised,0.7692,0.4974,0.9182,13,synthetic sample data (not a real result)
+model-a-autocorrects,age_group,2-3,t2_errors_caught,0.3000,0.1078,0.6032,10,synthetic sample data (not a real result); calls derived from words
+model-a-autocorrects,age_group,2-3,t2_false_alarms,0.0000,0.0000,0.5615,3,synthetic sample data (not a real result); calls derived from words
+model-a-autocorrects,age_group,2-3,t2_kappa,0.1651,0.0000,0.4348,13,synthetic sample data (not a real result); calls derived from words
+model-a-autocorrects,age_group,4-5,t1_recognised,0.9333,0.7018,0.9881,15,synthetic sample data (not a real result)
+model-a-autocorrects,age_group,4-5,t2_errors_caught,0.1111,0.0199,0.4350,9,synthetic sample data (not a real result); calls derived from words
+model-a-autocorrects,age_group,4-5,t2_false_alarms,0.0000,0.0000,0.3903,6,synthetic sample data (not a real result); calls derived from words
+model-a-autocorrects,age_group,4-5,t2_kappa,0.0909,0.0000,0.3590,15,synthetic sample data (not a real result); calls derived from words
+model-a-autocorrects,age_group,6,t1_recognised,0.7857,0.5241,0.9243,14,synthetic sample data (not a real result)
+model-a-autocorrects,age_group,6,t2_errors_caught,0.0000,0.0000,0.3903,6,synthetic sample data (not a real result); calls derived from words
+model-a-autocorrects,age_group,6,t2_false_alarms,0.3750,0.1368,0.6943,8,synthetic sample data (not a real result); calls derived from words
+model-a-autocorrects,age_group,6,t2_kappa,-0.4000,-0.6545,0.0000,14,synthetic sample data (not a real result); calls derived from words
+model-b-literal,overall,All,t1_recognised,0.5357,0.3581,0.7047,28,synthetic sample data (not a real result)
+model-b-literal,overall,All,t2_errors_caught,0.7500,0.5050,0.8982,16,synthetic sample data (not a real result); calls derived from words
+model-b-literal,overall,All,t2_false_alarms,0.0833,0.0149,0.3539,12,synthetic sample data (not a real result); calls derived from words
+model-b-literal,overall,All,t2_kappa,0.6465,0.3502,0.8594,28,synthetic sample data (not a real result); calls derived from words
+model-b-literal,language,te,t1_recognised,0.3571,0.1634,0.6124,14,synthetic sample data (not a real result)
+model-b-literal,language,te,t2_errors_caught,0.8889,0.5650,0.9801,9,synthetic sample data (not a real result); calls derived from words
+model-b-literal,language,te,t2_false_alarms,0.2000,0.0362,0.6245,5,synthetic sample data (not a real result); calls derived from words
+model-b-literal,language,te,t2_kappa,0.6889,0.1860,1.0000,14,synthetic sample data (not a real result); calls derived from words
+model-b-literal,language,hi,t1_recognised,0.7143,0.4535,0.8828,14,synthetic sample data (not a real result)
+model-b-literal,language,hi,t2_errors_caught,0.5714,0.2505,0.8418,7,synthetic sample data (not a real result); calls derived from words
+model-b-literal,language,hi,t2_false_alarms,0.0000,0.0000,0.3543,7,synthetic sample data (not a real result); calls derived from words
+model-b-literal,language,hi,t2_kappa,0.5714,0.1860,1.0000,14,synthetic sample data (not a real result); calls derived from words
+model-b-literal,language,en,t1_recognised,,,,0,synthetic sample data (not a real result)
+model-b-literal,language,en,t2_errors_caught,,,,0,synthetic sample data (not a real result); calls derived from words
+model-b-literal,language,en,t2_false_alarms,,,,0,synthetic sample data (not a real result); calls derived from words
+model-b-literal,language,en,t2_kappa,,,,0,synthetic sample data (not a real result); calls derived from words
+model-b-literal,age_group,2-3,t1_recognised,0.2500,0.0715,0.5907,8,synthetic sample data (not a real result)
+model-b-literal,age_group,2-3,t2_errors_caught,1.0000,0.6097,1.0000,6,synthetic sample data (not a real result); calls derived from words
+model-b-literal,age_group,2-3,t2_false_alarms,0.0000,0.0000,0.6576,2,synthetic sample data (not a real result); calls derived from words
+model-b-literal,age_group,2-3,t2_kappa,1.0000,1.0000,1.0000,8,synthetic sample data (not a real result); calls derived from words
+model-b-literal,age_group,4-5,t1_recognised,0.5000,0.2366,0.7634,10,synthetic sample data (not a real result)
+model-b-literal,age_group,4-5,t2_errors_caught,0.6667,0.3000,0.9032,6,synthetic sample data (not a real result); calls derived from words
+model-b-literal,age_group,4-5,t2_false_alarms,0.2500,0.0456,0.6994,4,synthetic sample data (not a real result); calls derived from words
+model-b-literal,age_group,4-5,t2_kappa,0.4000,-0.2000,0.8000,10,synthetic sample data (not a real result); calls derived from words
+model-b-literal,age_group,6,t1_recognised,0.8000,0.4902,0.9433,10,synthetic sample data (not a real result)
+model-b-literal,age_group,6,t2_errors_caught,0.5000,0.1500,0.8500,4,synthetic sample data (not a real result); calls derived from words
+model-b-literal,age_group,6,t2_false_alarms,0.0000,0.0000,0.3903,6,synthetic sample data (not a real result); calls derived from words
+model-b-literal,age_group,6,t2_kappa,0.5455,0.0000,1.0000,10,synthetic sample data (not a real result); calls derived from words
+model-c-mixed,overall,All,t1_recognised,0.5238,0.3772,0.6664,42,synthetic sample data (not a real result)
+model-c-mixed,overall,All,t2_errors_caught,0.6000,0.4074,0.7660,25,synthetic sample data (not a real result); calls derived from words
+model-c-mixed,overall,All,t2_false_alarms,0.2941,0.1328,0.5313,17,synthetic sample data (not a real result); calls derived from words
+model-c-mixed,overall,All,t2_kappa,0.2921,0.0000,0.5616,42,synthetic sample data (not a real result); calls derived from words
+model-c-mixed,language,te,t1_recognised,0.6429,0.3876,0.8366,14,synthetic sample data (not a real result)
+model-c-mixed,language,te,t2_errors_caught,0.4444,0.1888,0.7333,9,synthetic sample data (not a real result); calls derived from words
+model-c-mixed,language,te,t2_false_alarms,0.2000,0.0362,0.6245,5,synthetic sample data (not a real result); calls derived from words
+model-c-mixed,language,te,t2_kappa,0.2075,-0.2353,0.5898,14,synthetic sample data (not a real result); calls derived from words
+model-c-mixed,language,hi,t1_recognised,0.5000,0.2680,0.7320,14,synthetic sample data (not a real result)
+model-c-mixed,language,hi,t2_errors_caught,0.7143,0.3589,0.9178,7,synthetic sample data (not a real result); calls derived from words
+model-c-mixed,language,hi,t2_false_alarms,0.2857,0.0822,0.6411,7,synthetic sample data (not a real result); calls derived from words
+model-c-mixed,language,hi,t2_kappa,0.4286,-0.0772,0.8571,14,synthetic sample data (not a real result); calls derived from words
+model-c-mixed,language,en,t1_recognised,0.4286,0.2138,0.6741,14,synthetic sample data (not a real result)
+model-c-mixed,language,en,t2_errors_caught,0.6667,0.3542,0.8794,9,synthetic sample data (not a real result); calls derived from words
+model-c-mixed,language,en,t2_false_alarms,0.4000,0.1176,0.7693,5,synthetic sample data (not a real result); calls derived from words
+model-c-mixed,language,en,t2_kappa,0.2553,-0.2564,0.7200,14,synthetic sample data (not a real result); calls derived from words
+model-c-mixed,age_group,2-3,t1_recognised,0.3846,0.1771,0.6448,13,synthetic sample data (not a real result)
+model-c-mixed,age_group,2-3,t2_errors_caught,0.7000,0.3968,0.8922,10,synthetic sample data (not a real result); calls derived from words
+model-c-mixed,age_group,2-3,t2_false_alarms,0.3333,0.0615,0.7923,3,synthetic sample data (not a real result); calls derived from words
+model-c-mixed,age_group,2-3,t2_kappa,0.2973,-0.2267,0.8060,13,synthetic sample data (not a real result); calls derived from words
+model-c-mixed,age_group,4-5,t1_recognised,0.5333,0.3012,0.7519,15,synthetic sample data (not a real result)
+model-c-mixed,age_group,4-5,t2_errors_caught,0.5556,0.2667,0.8112,9,synthetic sample data (not a real result); calls derived from words
+model-c-mixed,age_group,4-5,t2_false_alarms,0.3333,0.0968,0.7000,6,synthetic sample data (not a real result); calls derived from words
+model-c-mixed,age_group,4-5,t2_kappa,0.2105,-0.3158,0.6154,15,synthetic sample data (not a real result); calls derived from words
+model-c-mixed,age_group,6,t1_recognised,0.6429,0.3876,0.8366,14,synthetic sample data (not a real result)
+model-c-mixed,age_group,6,t2_errors_caught,0.5000,0.1876,0.8124,6,synthetic sample data (not a real result); calls derived from words
+model-c-mixed,age_group,6,t2_false_alarms,0.2500,0.0715,0.5907,8,synthetic sample data (not a real result); calls derived from words
+model-c-mixed,age_group,6,t2_kappa,0.2553,-0.2857,0.7143,14,synthetic sample data (not a real result); calls derived from words
+model-d-phones,overall,All,t2_errors_caught,0.8400,0.6535,0.9360,25,synthetic sample data (not a real result); calls derived from sounds
+model-d-phones,overall,All,t2_false_alarms,0.5882,0.3601,0.7839,17,synthetic sample data (not a real result); calls derived from sounds
+model-d-phones,overall,All,t2_kappa,0.2668,-0.0467,0.5264,42,synthetic sample data (not a real result); calls derived from sounds
+model-d-phones,overall,All,t3_per,0.1899,0.1447,0.2384,42,synthetic sample data (not a real result)
+model-d-phones,language,te,t2_errors_caught,0.8889,0.5650,0.9801,9,synthetic sample data (not a real result); calls derived from sounds
+model-d-phones,language,te,t2_false_alarms,0.4000,0.1176,0.7693,5,synthetic sample data (not a real result); calls derived from sounds
+model-d-phones,language,te,t2_kappa,0.5116,-0.0244,1.0000,14,synthetic sample data (not a real result); calls derived from sounds
+model-d-phones,language,te,t3_per,0.1552,0.0926,0.2167,14,synthetic sample data (not a real result)
+model-d-phones,language,hi,t2_errors_caught,1.0000,0.6457,1.0000,7,synthetic sample data (not a real result); calls derived from sounds
+model-d-phones,language,hi,t2_false_alarms,0.7143,0.3589,0.9178,7,synthetic sample data (not a real result); calls derived from sounds
+model-d-phones,language,hi,t2_kappa,0.2857,0.0000,0.6595,14,synthetic sample data (not a real result); calls derived from sounds
+model-d-phones,language,hi,t3_per,0.2453,0.1607,0.3400,14,synthetic sample data (not a real result)
+model-d-phones,language,en,t2_errors_caught,0.6667,0.3542,0.8794,9,synthetic sample data (not a real result); calls derived from sounds
+model-d-phones,language,en,t2_false_alarms,0.6000,0.2307,0.8824,5,synthetic sample data (not a real result); calls derived from sounds
+model-d-phones,language,en,t2_kappa,0.0667,-0.4000,0.5714,14,synthetic sample data (not a real result); calls derived from sounds
+model-d-phones,language,en,t3_per,0.1702,0.0930,0.2500,14,synthetic sample data (not a real result)
+model-d-phones,age_group,2-3,t2_errors_caught,1.0000,0.7225,1.0000,10,synthetic sample data (not a real result); calls derived from sounds
+model-d-phones,age_group,2-3,t2_false_alarms,0.3333,0.0615,0.7923,3,synthetic sample data (not a real result); calls derived from sounds
+model-d-phones,age_group,2-3,t2_kappa,0.7547,0.0000,1.0000,13,synthetic sample data (not a real result); calls derived from sounds
+model-d-phones,age_group,2-3,t3_per,0.1481,0.0769,0.2281,13,synthetic sample data (not a real result)
+model-d-phones,age_group,4-5,t2_errors_caught,0.6667,0.3542,0.8794,9,synthetic sample data (not a real result); calls derived from sounds
+model-d-phones,age_group,4-5,t2_false_alarms,0.8333,0.4365,0.9699,6,synthetic sample data (not a real result); calls derived from sounds
+model-d-phones,age_group,4-5,t2_kappa,-0.1765,-0.5714,0.2424,15,synthetic sample data (not a real result); calls derived from sounds
+model-d-phones,age_group,4-5,t3_per,0.2308,0.1731,0.2857,15,synthetic sample data (not a real result)
+model-d-phones,age_group,6,t2_errors_caught,0.8333,0.4365,0.9699,6,synthetic sample data (not a real result); calls derived from sounds
+model-d-phones,age_group,6,t2_false_alarms,0.5000,0.2152,0.7848,8,synthetic sample data (not a real result); calls derived from sounds
+model-d-phones,age_group,6,t2_kappa,0.3137,-0.1455,0.7200,14,synthetic sample data (not a real result); calls derived from sounds
+model-d-phones,age_group,6,t3_per,0.1923,0.1111,0.2942,14,synthetic sample data (not a real result)
+model-e-checker,overall,All,t2_errors_caught,0.8125,0.5699,0.9341,16,synthetic sample data (not a real result)
+model-e-checker,overall,All,t2_false_alarms,0.0833,0.0149,0.3539,12,synthetic sample data (not a real result)
+model-e-checker,overall,All,t2_kappa,0.7143,0.4286,0.9286,28,synthetic sample data (not a real result)
+model-e-checker,language,te,t2_errors_caught,,,,0,synthetic sample data (not a real result)
+model-e-checker,language,te,t2_false_alarms,,,,0,synthetic sample data (not a real result)
+model-e-checker,language,te,t2_kappa,,,,0,synthetic sample data (not a real result)
+model-e-checker,language,hi,t2_errors_caught,0.7143,0.3589,0.9178,7,synthetic sample data (not a real result)
+model-e-checker,language,hi,t2_false_alarms,0.0000,0.0000,0.3543,7,synthetic sample data (not a real result)
+model-e-checker,language,hi,t2_kappa,0.7143,0.3226,1.0000,14,synthetic sample data (not a real result)
+model-e-checker,language,en,t2_errors_caught,0.8889,0.5650,0.9801,9,synthetic sample data (not a real result)
+model-e-checker,language,en,t2_false_alarms,0.2000,0.0362,0.6245,5,synthetic sample data (not a real result)
+model-e-checker,language,en,t2_kappa,0.6889,0.1860,1.0000,14,synthetic sample data (not a real result)
+model-e-checker,age_group,2-3,t2_errors_caught,1.0000,0.6457,1.0000,7,synthetic sample data (not a real result)
+model-e-checker,age_group,2-3,t2_false_alarms,0.0000,0.0000,0.6576,2,synthetic sample data (not a real result)
+model-e-checker,age_group,2-3,t2_kappa,1.0000,1.0000,1.0000,9,synthetic sample data (not a real result)
+model-e-checker,age_group,4-5,t2_errors_caught,0.6667,0.3000,0.9032,6,synthetic sample data (not a real result)
+model-e-checker,age_group,4-5,t2_false_alarms,0.2500,0.0456,0.6994,4,synthetic sample data (not a real result)
+model-e-checker,age_group,4-5,t2_kappa,0.4000,-0.2000,1.0000,10,synthetic sample data (not a real result)
+model-e-checker,age_group,6,t2_errors_caught,0.6667,0.2077,0.9385,3,synthetic sample data (not a real result)
+model-e-checker,age_group,6,t2_false_alarms,0.0000,0.0000,0.3903,6,synthetic sample data (not a real result)
+model-e-checker,age_group,6,t2_kappa,0.7273,0.0000,1.0000,9,synthetic sample data (not a real result)

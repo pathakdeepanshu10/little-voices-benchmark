@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="366" viewBox="0 0 880 366" role="img" aria-labelledby="title desc">
+  <title id="title">One clip, three tracks</title>
+  <desc id="desc">The picture shows a rabbit and the child says "wabbit". Track 1, recognition: the AI writes "rabbit", which matches the picture, so it passes. Track 2, error detection: the AI says "mispronounced" and the therapists marked an error, so it passes. Track 3, sound by sound: the AI hears r æ b ɪ t, the therapists heard w æ b ɪ t. The first sound differs, so 1 of 5 sounds is wrong, a 20 percent phone error rate. These are example answers from three different kinds of model: one that writes words, one that says correct or mispronounced itself, and one that writes sounds. A model that only writes words could not pass both Track 1 and Track 2 on this clip.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; fill: #1f2328; }
+    .muted { fill: #59636e; }
+    .small { font-size: 12px; }
+    .title { font-size: 15px; font-weight: 600; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "Cascadia Mono", Consolas, Menlo, monospace; font-size: 14px; }
+    .card { fill: #ffffff; stroke: #d1d9e0; stroke-width: 1; }
+    .tile { fill: #f6f8fa; stroke: #d1d9e0; stroke-width: 1; }
+    .bad { fill: #ffebe9; stroke: #ff8182; }
+    .flow { fill: none; stroke: #8c959f; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+
+  <rect x="0.5" y="0.5" width="879" height="365" rx="12" fill="#ffffff" stroke="#d1d9e0"/>
+
+  <!-- The clip -->
+  <rect x="20" y="20" width="196" height="300" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/>
+  <text x="36" y="45" class="small" font-weight="600">One clip</text>
+  <clipPath id="picture"><rect x="36" y="58" width="164" height="128" rx="10"/></clipPath>
+  <rect class="card" x="36" y="58" width="164" height="128" rx="10"/>
+  <image clip-path="url(#picture)" x="60" y="62" width="116" height="116" href="data:image/jpeg;base64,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"/>
+  <text x="118" y="206" text-anchor="middle" class="small muted">The picture: <tspan font-weight="600" style="fill:#1f2328">rabbit</tspan></text>
+  <text x="118" y="238" text-anchor="middle" class="small muted">The child says</text>
+  <path d="M70 250 h96 a22 22 0 0 1 0 44 h-58 l-14 10 l2 -10 h-26 a22 22 0 0 1 0 -44 z" fill="#ffffff" stroke="#59636e" stroke-width="1.5" stroke-linejoin="round"/>
+  <text x="118" y="279" text-anchor="middle" font-size="19" font-style="italic">“wabbit”</text>
+
+  <!-- One clip feeds all three tracks -->
+  <path class="flow" d="M216 170 h10 M226 66 V274 M226 66 h6 M226 170 h6 M226 274 h6"/>
+
+  <!-- Track 1 -->
+  <rect class="card" x="236" y="20" width="624" height="92" rx="10"/>
+  <circle cx="264" cy="66" r="13" fill="#257de0"/>
+  <text x="264" y="71" text-anchor="middle" font-size="14" font-weight="600" style="fill:#ffffff">1</text>
+  <text x="290" y="60" class="title">Recognition</text>
+  <text x="290" y="82" class="small muted">Did the AI get the word the child meant?</text>
+  <line x1="556" y1="36" x2="556" y2="96" stroke="#d1d9e0"/>
+  <text x="572" y="59" class="small muted">AI writes</text>
+  <text x="648" y="59" class="mono">rabbit</text>
+  <text x="572" y="87" class="small muted">Picture</text>
+  <text x="648" y="87" class="mono">rabbit</text>
+  <rect x="782" y="54" width="70" height="24" rx="12" fill="#dafbe1"/>
+  <path d="M800 66.5l3 3l6 -6.5" fill="none" stroke="#1a7f37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="814" y="70.5" font-size="12" font-weight="600" style="fill:#1a7f37">Pass</text>
+
+  <!-- Track 2 -->
+  <rect class="card" x="236" y="124" width="624" height="92" rx="10"/>
+  <circle cx="264" cy="170" r="13" fill="#f47230"/>
+  <text x="264" y="175" text-anchor="middle" font-size="14" font-weight="600" style="fill:#ffffff">2</text>
+  <text x="290" y="164" class="title">Error detection</text>
+  <text x="290" y="186" class="small muted">Did the AI notice the child said it wrong?</text>
+  <line x1="556" y1="140" x2="556" y2="200" stroke="#d1d9e0"/>
+  <text x="572" y="163" class="small muted">AI says</text>
+  <text x="648" y="163" class="mono">mispronounced</text>
+  <text x="572" y="191" class="small muted">Therapists</text>
+  <text x="648" y="191" class="mono">error</text>
+  <rect x="782" y="158" width="70" height="24" rx="12" fill="#dafbe1"/>
+  <path d="M800 170.5l3 3l6 -6.5" fill="none" stroke="#1a7f37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="814" y="174.5" font-size="12" font-weight="600" style="fill:#1a7f37">Pass</text>
+
+  <!-- Track 3 -->
+  <rect class="card" x="236" y="228" width="624" height="92" rx="10"/>
+  <circle cx="264" cy="274" r="13" fill="#00a383"/>
+  <text x="264" y="279" text-anchor="middle" font-size="14" font-weight="600" style="fill:#ffffff">3</text>
+  <text x="290" y="268" class="title">Sound by sound <tspan class="muted" font-weight="400" font-size="11">(sound-level models only)</tspan></text>
+  <text x="290" y="290" class="small muted">Did the AI hear each sound the child made?</text>
+  <line x1="556" y1="244" x2="556" y2="304" stroke="#d1d9e0"/>
+  <text x="572" y="267" class="small muted">AI hears</text>
+  <rect class="tile bad" x="648" y="251" width="22" height="22" rx="4"/><text x="659" y="267" text-anchor="middle" font-size="14">r</text>
+  <rect class="tile" x="674" y="251" width="22" height="22" rx="4"/><text x="685" y="267" text-anchor="middle" font-size="14">æ</text>
+  <rect class="tile" x="700" y="251" width="22" height="22" rx="4"/><text x="711" y="267" text-anchor="middle" font-size="14">b</text>
+  <rect class="tile" x="726" y="251" width="22" height="22" rx="4"/><text x="737" y="267" text-anchor="middle" font-size="14">ɪ</text>
+  <rect class="tile" x="752" y="251" width="22" height="22" rx="4"/><text x="763" y="267" text-anchor="middle" font-size="14">t</text>
+  <text x="572" y="295" class="small muted">Therapists</text>
+  <rect class="tile bad" x="648" y="279" width="22" height="22" rx="4"/><text x="659" y="295" text-anchor="middle" font-size="14">w</text>
+  <rect class="tile" x="674" y="279" width="22" height="22" rx="4"/><text x="685" y="295" text-anchor="middle" font-size="14">æ</text>
+  <rect class="tile" x="700" y="279" width="22" height="22" rx="4"/><text x="711" y="295" text-anchor="middle" font-size="14">b</text>
+  <rect class="tile" x="726" y="279" width="22" height="22" rx="4"/><text x="737" y="295" text-anchor="middle" font-size="14">ɪ</text>
+  <rect class="tile" x="752" y="279" width="22" height="22" rx="4"/><text x="763" y="295" text-anchor="middle" font-size="14">t</text>
+  <rect x="782" y="262" width="70" height="24" rx="12" fill="#fff8c5"/>
+  <text x="817" y="278.5" text-anchor="middle" font-size="12" font-weight="600" style="fill:#7d4e00">20% wrong</text>
+  <!-- Footnote -->
+  <text x="20" y="346" class="small muted">Example answers from three different kinds of AI: one writes words, one says correct or mispronounced itself, one writes sounds.</text>
+</svg>

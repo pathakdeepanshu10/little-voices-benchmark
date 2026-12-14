@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "little-voices-benchmark"
+version = "0.1.0"
+description = "An open, therapist-checked benchmark of speech AI for Indian children aged 2-6 (Telugu, Hindi, Indian English)."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+# The scoring code uses only the Python standard library.
+dependencies = []
+
+[project.optional-dependencies]
+# Only needed to run real models on audio (custodian side).
+runners = ["torch", "torchaudio", "transformers>=4.56", "librosa", "soundfile", "requests", "allosaurus"]
+g2p = ["g2p_en", "epitran"]
+
+[project.scripts]
+lvb-report = "lvb.report:main"
+lvb-run = "lvb.runners.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["lvb*"]

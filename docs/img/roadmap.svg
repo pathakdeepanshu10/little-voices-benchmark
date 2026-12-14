@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="200" viewBox="0 0 880 200" role="img" aria-labelledby="title desc">
+  <title id="title">Status and plan</title>
+  <desc id="desc">Done now: methodology, consent rules, scoring code for all three tracks, tests and model runners. During the Fellowship: the real test set of about 300 children in three languages, recorded through partner NGOs, clinics and preschools, double-labelled by therapists and held by an independent custodian. Then: a public report card of scores by track, language and age group.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; fill: #1f2328; }
+    .muted { fill: #59636e; }
+    .small { font-size: 12px; }
+    .stage { font-size: 11px; font-weight: 600; letter-spacing: 0.06em; fill: #59636e; }
+    .title { font-size: 14px; font-weight: 600; }
+  </style>
+
+  <rect x="0.5" y="0.5" width="879" height="199" rx="12" fill="#ffffff" stroke="#d1d9e0"/>
+
+  <line x1="40" y1="64" x2="840" y2="64" stroke="#d1d9e0" stroke-width="2"/>
+  <line x1="40" y1="64" x2="190" y2="64" stroke="#257de0" stroke-width="2"/>
+
+  <!-- 1: done -->
+  <text x="40" y="40" class="stage">NOW · DONE</text>
+  <circle cx="48" cy="64" r="9" fill="#257de0"/>
+  <path d="M44 64.5l2.6 2.6L52 61.7" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="40" y="102" class="title">Rules and code</text>
+  <text x="40" y="124" class="small muted">Methodology, consent rules,</text>
+  <text x="40" y="141" class="small muted">scoring for all three tracks,</text>
+  <text x="40" y="158" class="small muted">tests and model runners</text>
+
+  <!-- 2: fellowship -->
+  <text x="330" y="40" class="stage">DURING THE FELLOWSHIP</text>
+  <circle cx="338" cy="64" r="8" fill="#ffffff" stroke="#257de0" stroke-width="2"/>
+  <text x="330" y="102" class="title">The real test set</text>
+  <text x="330" y="124" class="small muted">About 300 children, 3 languages,</text>
+  <text x="330" y="141" class="small muted">double-labelled by therapists,</text>
+  <text x="330" y="158" class="small muted">held by an independent custodian</text>
+
+  <!-- 3: report -->
+  <text x="620" y="40" class="stage">THEN</text>
+  <circle cx="628" cy="64" r="8" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <text x="620" y="102" class="title">Public report card</text>
+  <text x="620" y="124" class="small muted">Every model on the same clips,</text>
+  <text x="620" y="141" class="small muted">by track, language and age,</text>
+  <text x="620" y="158" class="small muted">with margins of error</text>
+</svg>

@@ -221,3 +221,17 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- Little Voices Benchmark ---------------------------------------------
+# Children's recordings and real labels must never be committed.
+# Only made-up sample data (data/sample/) belongs in this repository.
+data/private/
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.ogg
+*.opus
+*.webm
+*.aac
+*.amr

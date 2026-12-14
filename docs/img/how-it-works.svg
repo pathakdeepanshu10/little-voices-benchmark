@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300" role="img" aria-labelledby="title desc">
+  <title id="title">How the benchmark works</title>
+  <desc id="desc">Inside the independent custodian: a child names a picture; two speech therapists label the clip independently without seeing any AI output, and a third settles disagreements; each AI model hears the same clip with the same settings; the answers are compared with the therapists' labels, track by track. Only the scores are published, by track, language and age group, with 95 percent intervals.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; fill: #1f2328; }
+    .muted { fill: #59636e; }
+    .small { font-size: 12px; }
+    .title { font-size: 14px; font-weight: 600; }
+    .card { fill: #ffffff; stroke: #d1d9e0; stroke-width: 1; }
+    .icon { fill: none; stroke: #1f2328; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+    .flow { fill: none; stroke: #8c959f; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+
+  <rect x="0.5" y="0.5" width="879" height="299" rx="12" fill="#ffffff" stroke="#d1d9e0"/>
+
+  <!-- Custodian boundary -->
+  <rect x="20" y="20" width="640" height="260" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/>
+  <g class="icon" transform="translate(36 34) scale(0.75)">
+    <rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/>
+  </g>
+  <text x="62" y="49" class="small" font-weight="600">Independent custodian</text>
+  <text x="204" y="49" class="small muted">The audio and per-clip labels are never released</text>
+
+  <!-- A: child -->
+  <rect class="card" x="36" y="112" width="164" height="112" rx="10"/>
+  <g class="icon" transform="translate(52 128)">
+    <circle cx="10" cy="7" r="3.5"/><path d="M3 21v-2a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v2"/><path d="M18 5.5a4.5 4.5 0 0 1 0 6"/><path d="M21 3.5a8 8 0 0 1 0 10"/>
+  </g>
+  <text x="52" y="176" class="title">A child names</text>
+  <text x="52" y="194" class="title">a picture</text>
+  <text x="52" y="213" class="small muted">One word, aged 2–6</text>
+
+  <!-- B1: therapists -->
+  <rect class="card" x="240" y="72" width="216" height="92" rx="10"/>
+  <g class="icon" transform="translate(256 88)">
+    <path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="7" rx="1.5"/><rect x="17" y="14" width="4" height="7" rx="1.5"/>
+  </g>
+  <text x="290" y="100" class="title">Two therapists label it</text>
+  <text x="256" y="128" class="small muted">Independently, without seeing</text>
+  <text x="256" y="145" class="small muted">any AI output. A third settles ties.</text>
+
+  <!-- B2: models -->
+  <rect class="card" x="240" y="176" width="216" height="92" rx="10"/>
+  <g class="icon" transform="translate(256 192)">
+    <rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/>
+  </g>
+  <text x="290" y="204" class="title">Each AI model hears it</text>
+  <text x="256" y="232" class="small muted">Same audio, same language hint,</text>
+  <text x="256" y="249" class="small muted">default settings, no tuning.</text>
+
+  <!-- C: compare -->
+  <rect class="card" x="496" y="112" width="148" height="112" rx="10"/>
+  <g class="icon" transform="translate(512 128)">
+    <path d="M12 3v18M7 21h10M4 7h16"/><path d="M4 7l-3 6a3 3 0 0 0 6 0z"/><path d="M20 7l-3 6a3 3 0 0 0 6 0z"/>
+  </g>
+  <text x="512" y="176" class="title">Answers</text>
+  <text x="512" y="194" class="title">compared</text>
+  <text x="512" y="213" class="small muted">AI vs therapists</text>
+
+  <!-- D: public scores -->
+  <rect class="card" x="700" y="112" width="160" height="112" rx="10"/>
+  <g class="icon" transform="translate(716 128)">
+    <path d="M3 21h18"/><rect x="5" y="11" width="3.2" height="7" rx="1"/><rect x="10.4" y="5" width="3.2" height="13" rx="1"/><rect x="15.8" y="13" width="3.2" height="5" rx="1"/>
+  </g>
+  <text x="716" y="176" class="title">Public scores</text>
+  <text x="716" y="195" class="small muted">By track, language and</text>
+  <text x="716" y="212" class="small muted">age, with 95% intervals</text>
+
+  <!-- Flows -->
+  <path class="flow" d="M200 150 h14 a6 6 0 0 0 6 -6 v-20 a6 6 0 0 1 6 -6 h10 m-6 -5 l6 5 l-6 5"/>
+  <path class="flow" d="M200 186 h14 a6 6 0 0 1 6 6 v24 a6 6 0 0 0 6 6 h10 m-6 -5 l6 5 l-6 5"/>
+  <path class="flow" d="M456 118 h14 a6 6 0 0 1 6 6 v20 a6 6 0 0 0 6 6 h10 m-6 -5 l6 5 l-6 5"/>
+  <path class="flow" d="M456 222 h14 a6 6 0 0 0 6 -6 v-24 a6 6 0 0 1 6 -6 h10 m-6 -5 l6 5 l-6 5"/>
+  <path class="flow" d="M644 168 h52 m-6 -5 l6 5 l-6 5"/>
+  <text x="670" y="158" text-anchor="middle" font-size="11" class="muted">only</text>
+  <text x="670" y="186" text-anchor="middle" font-size="11" class="muted">scores</text>
+</svg>

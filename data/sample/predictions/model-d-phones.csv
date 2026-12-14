@@ -1,0 +1,46 @@
+clip_id,status,text,call,phones,phones_source
+syn-en-01,ok,,,w ɛ b ɪ t,model
+syn-en-02,ok,,,p ɪ s,model
+syn-en-03,ok,,,b o l,model
+syn-en-04,ok,,,t æ t,model
+syn-en-05,ok,,,n a n ə,model
+syn-en-06,ok,,,s ʌ n,model
+syn-en-07,ok,,,p u n,model
+syn-en-08,ok,,,k a,model
+syn-en-09,ok,,,t r i,model
+syn-en-10,ok,,,a p ə l,model
+syn-en-11,ok,,,f w ɔ k,model
+syn-en-12,ok,,,ʃ u,model
+syn-en-13,ok,,,s t a r,model
+syn-en-14,ok,,,d ɔ g,model
+syn-en-15,ok,,,,
+syn-hi-01,ok,,,t u t aː,model
+syn-hi-02,ok,,,m ə s l i,model
+syn-hi-03,ok,,,p aː n iː,model
+syn-hi-04,ok,,,tʃ i l ɪ j aː,model
+syn-hi-05,ok,,,,
+syn-hi-06,ok,,,ʃ e b,model
+syn-hi-07,ok,,,b ɪ l iː,model
+syn-hi-08,ok,,,l oː t iː,model
+syn-hi-09,ok,,,g ə r,model
+syn-hi-10,ok,,,g aː,model
+syn-hi-11,ok,,,k eː l aː,model
+syn-hi-12,ok,,,h aː t̪ iː,model
+syn-hi-13,ok,,,p uː l,model
+syn-hi-14,ok,,,d̪ uː d̪,model
+syn-hi-15,ok,,,g eː n d̪,model
+syn-te-01,ok,,,t̪ u k a,model
+syn-te-02,ok,,,s eː p a,model
+syn-te-03,ok,,,p aː l u,model
+syn-te-04,ok,,,e n u d u,model
+syn-te-05,ok,,,,
+syn-te-06,ok,,,n iː l u,model
+syn-te-07,ok,,,p i lː i,model
+syn-te-08,ok,,,t oː t̪ i,model
+syn-te-09,ok,,,b a n t̪ i,model
+syn-te-10,ok,,,aː v u,model
+syn-te-11,ok,,,l o ʈ e,model
+syn-te-12,ok,,,i lː u,model
+syn-te-13,ok,,,m a m i d i,model
+syn-te-14,ok,,,p u ʋ u,model
+syn-te-15,ok,,,p a k s i,model

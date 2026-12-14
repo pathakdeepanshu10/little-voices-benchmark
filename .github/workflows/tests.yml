@@ -1,0 +1,25 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.14"]  # oldest supported and a recent release
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install (scoring code only, no extra dependencies)
+        run: pip install -e .
+      - name: Run tests
+        run: python -m unittest -v
+      - name: Check the sample report is up to date
+        run: |
+          lvb-report
+          git diff --exit-code results/
