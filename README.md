@@ -20,7 +20,7 @@ Many companies sell speech AI that they say works for children. We know of no pu
 | Track | The question | Who needs it |
 |---|---|---|
 | **1. Recognition** | Did the AI understand the word the child *meant*? | Voice apps, games, learning tools |
-| **2. Error detection** | Did the AI *notice* the child said it wrong, without false alarms? | Screening and speech-therapy tools |
+| **2. Error detection** | Did the AI *notice* when the child's word differed from the adult form, without false alarms? | Screening and speech-therapy tools |
 | **3. Sound by sound** *(sound-level models only)* | Did the AI hear *exactly which sounds* the child made? | Detailed speech-diagnosis tools |
 
 Each track is open to the models that can answer it:
@@ -33,6 +33,8 @@ A model that does not say *correct* or *mispronounced* itself gets a Track 2 cal
 ## Why the tracks are scored separately
 
 Most speech AI is built to auto-correct. Writing "rabbit" when a child says "wabbit" passes Track 1, but it hides the mistake a therapist needs to see on Track 2. For a model that only writes words, every mispronounced word counts for one track or the other, never both. A single accuracy number would mix the two, so the benchmark reports them separately.
+
+Track 2 asks only whether a model notices that a child's word differs from the adult form. It does not judge whether that difference is normal for the child's age: "wabbit" is common at age 3. What is typical for a child's age is a clinical judgement, and the benchmark leaves it to therapists.
 
 <p align="center">
   <img src="docs/img/sample-two-skills.svg" width="880" alt="Chart of synthetic sample data for three models that write words. For such a model, writing the word the child meant hides how they said it. model-a, which auto-corrects, understood 83% of words but caught only 16% of errors. model-b, which writes what it hears, understood 54% and caught 75%. model-c understood 52% and caught 60%.">
@@ -69,6 +71,8 @@ Read more: **[METHODOLOGY.md](METHODOLOGY.md)** (tracks, labelling, scoring, ind
 
 No children's recordings have been collected for the benchmark yet, so no real results exist. Every score in this repository comes from the made-up sample.
 
+The consent form and process in [CONSENT.md](CONSENT.md) are drafts. Before any child is recorded, partner organisations test them with parents and anganwadi workers in each language, and what changes because of that feedback is published.
+
 [PLAN.md](PLAN.md) sets out what the Fellowship year delivers, month by month, and what could go wrong. Draft versions of the [labelling guide](docs/labelling-guide.md) and the [recording protocol](docs/recording-protocol.md) are written as starting points for the therapists and partner organisations to revise once they are recruited.
 
 ## Try the scoring code
@@ -100,6 +104,14 @@ data/sample/        made-up labels, and the answers of five invented models
 results/            generated sample report (CSV and Markdown)
 tests/              checks that each scorer gives the right answer on simple examples
 ```
+
+## Who is behind this
+
+The benchmark is led by Deepanshu Pathak ([LinkedIn](https://www.linkedin.com/in/deepanshu-pathak-ed/)). He co-founded Mimansa Play, a company that builds speech games and speech AI for young children. To keep the benchmark independent:
+
+- Mimansa Play's own model is not scored in version 1.
+- No Mimansa Play recordings, data or code are used. All code in this repository was written new for the benchmark.
+- The test set is held by an independent custodian, not by Mimansa Play or the maintainers of this repository.
 
 ## License
 
