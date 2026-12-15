@@ -1,5 +1,7 @@
 # Consent and children's data
 
+*Draft, version 0.1 (December 2026).* Before any child is recorded, partner organisations test this form and process with parents and anganwadi workers in each language, in two or three short sessions per language. What changes because of their feedback is published here.
+
 The children in this benchmark are aged 2 to 6. They cannot consent for themselves, so their parents or guardians decide, and the rules below exist to protect the children first.
 
 ## The rules in short
@@ -23,7 +25,7 @@ The children in this benchmark are aged 2 to 6. They cannot consent for themselv
 | Recorded | Not recorded |
 |---|---|
 | Audio of the picture-naming session: the child naming pictures, and the adult's questions | Video or photos |
-| Age group (2–3, 4–5, 6) | Name, date of birth, address, phone number |
+| Age group (2–3, 4–5 or 6, in completed years) | Name, date of birth, address, phone number |
 | Language, and general region for dialect notes | School or centre name in any released data |
 | Consent record, stored separately from the audio | Anything about the child's diagnosis or health |
 
