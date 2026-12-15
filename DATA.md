@@ -34,7 +34,7 @@ All files are UTF-8 CSV, so they open in any spreadsheet. Phones are IPA, writte
 |---|---|---|
 | `clip_id` | Unique clip code (no personal information) | `syn-en-01` |
 | `language` | `te`, `hi` or `en` | `en` |
-| `age_group` | `2-3`, `4-5` or `6` | `2-3` |
+| `age_group` | `2-3`, `4-5` or `6`, in completed years | `2-3` |
 | `intended_word` | The word for the picture | `rabbit` |
 | `accepted_variants` | Other accepted spellings, separated by `\|` | `kukka` |
 | `adult_phones` | How adults say the intended word. Other common forms are separated by `\|`. Used for the Track 2 call of models that write sounds. | `r æ b ɪ t` |
