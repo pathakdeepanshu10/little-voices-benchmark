@@ -10,7 +10,7 @@ Version 1 (draft, December 2026). This document fixes the rules *before* any rea
 
 | | Version 1 |
 |---|---|
-| Children | Aged 2–6, reported in three age groups: 2–3, 4–5, 6 |
+| Children | Aged 2–6, reported in three age groups by age in completed years: 2–3, 4–5 and 6 |
 | Languages | Telugu, Hindi, Indian English |
 | Task | Picture naming: the child sees a picture and says one word |
 | Test set | About 300 children, recorded through partner NGOs, clinics and preschools during the Fellowship |
@@ -40,6 +40,7 @@ Running example: the picture shows a **rabbit**, and the child says **"wabbit"**
   - **agreement:** Cohen's κ between the model's calls and the therapists' calls.
 - **Who can enter:** models that say *correct* or *mispronounced* themselves, such as pronunciation checkers, and models that write words or sounds. For a model that writes words or sounds, the call is worked out from what it wrote (§4.2).
 - **Who needs it:** screening and speech-therapy tools. Most speech AI is built to auto-correct, which hides the mistakes a therapist needs to see.
+- **What it does not judge:** whether a difference is normal for the child's age. "Wabbit" is common at age 3. Track 2 asks only whether a model notices that a word differs from the adult form. What is typical for a child's age is a clinical judgement, left to therapists.
 
 ### Track 3 (sound-level models only). Sound by sound: "Did the AI hear exactly which sounds the child made?"
 
@@ -160,6 +161,7 @@ The benchmark is only useful if no model maker can influence it. To keep it trus
 4. **Model makers can reply, not edit.** Each model maker sees its own aggregate scores two weeks before publication. It may send a short response, which is published next to the scores. Scores do not change.
 5. **Only benchmark recordings are used.** The test set contains only recordings collected for this benchmark, under its consent rules. Recordings collected for a product or for any other purpose are never used. All code in this repository was written new for this project.
 6. **Rules before results.** This methodology is published before data collection. Any change is versioned and explained in the repository history.
+7. **The maintainers' own models are not scored in version 1.** The benchmark lead co-founded Mimansa Play, which builds speech AI for children. Mimansa Play's model is not part of version 1, and no Mimansa Play recordings, data or code are used.
 
 ## 7. Running the models
 
